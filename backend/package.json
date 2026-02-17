@@ -1,0 +1,25 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fastify/multipart": "^9.4.0",
+    "axios": "^1.13.4",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.7.1",
+    "jsonwebtoken": "^9.0.3",
+    "jwks-rsa": "^3.2.2",
+    "langchain": "^1.2.11",
+    "pdf-parse": "^2.4.5",
+    "pg": "^8.18.0",
+    "qdrant-client": "^0.0.1"
+  }
+}
